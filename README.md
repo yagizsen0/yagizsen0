@@ -3,9 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=yagizsen0&label=Profile%20views&color=0e75b6&style=flat" alt="yagizsen0" /> </p>
 
-- 👨‍💻 All of my projects are available at [https://yagizsen.w3spaces.com/index.html](https://yagizsen.w3spaces.com/index.html)
-
-- 📫 How to reach me **senyagiz17@gmail.com**
+- 📫 Contact **senyagiz17@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
