@@ -12,7 +12,7 @@
     <img src="https://img.shields.io/badge/Instagram-%40yagizsen0-E1306C?style=for-the-badge&labelColor=161B22&logo=instagram&logoColor=E1306C" alt="Instagram — @yagizsen0" />
   </a><br />
   <a href="https://www.x.com/yagizsen0" target="_blank">
-    <img src="https://img.shields.io/badge/X-%40yagizsen0-27272A?style=for-the-badge&labelColor=161B22&logo=x&logoColor=F0EFEA" alt="X — @yagizsen0" />
+    <img src="https://img.shields.io/badge/-%40yagizsen0-27272A?style=for-the-badge&labelColor=161B22&logo=x&logoColor=F0EFEA" alt="X — @yagizsen0" />
   </a>
 </div>
 
