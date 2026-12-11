@@ -2,15 +2,19 @@
   <a href="https://www.biberzahi.com" target="_blank">
     <img src="./assets/hero-banner.svg" alt="Yağız ŞEN — Audio Engineering, Audio Tools &amp; Materials Science" width="100%" />
   </a>
+
+  <br /><br />
+
+  <a href="mailto:senyagiz17@gmail.com">
+    <img src="https://img.shields.io/badge/senyagiz17%40gmail.com-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email — senyagiz17@gmail.com" />
+  </a><br />
+  <a href="https://www.instagram.com/yagizsen0" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-%40yagizsen0-E1306C?style=for-the-badge&labelColor=161B22&logo=instagram&logoColor=E1306C" alt="Instagram — @yagizsen0" />
+  </a><br />
+  <a href="https://www.x.com/yagizsen0" target="_blank">
+    <img src="https://img.shields.io/badge/X-%40yagizsen0-27272A?style=for-the-badge&labelColor=161B22&logo=x&logoColor=F0EFEA" alt="X — @yagizsen0" />
+  </a>
 </div>
-
-<br />
-
-### Connect
-
-- [![Email — senyagiz17@gmail.com](https://img.shields.io/badge/senyagiz17%40gmail.com-0891B2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:senyagiz17@gmail.com)
-- [![Instagram — @yagizsen0](https://img.shields.io/badge/Instagram-%40yagizsen0-E1306C?style=for-the-badge&labelColor=161B22&logo=instagram&logoColor=E1306C)](https://www.instagram.com/yagizsen0)
-- [![X — @yagizsen0](https://img.shields.io/badge/X-%40yagizsen0-27272A?style=for-the-badge&labelColor=161B22&logo=x&logoColor=F0EFEA)](https://www.x.com/yagizsen0)
 
 <br />
 
