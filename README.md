@@ -1,9 +1,8 @@
 <h1 align="center">Hi 👋, I'm Yağız</h1>
-<h3 align="center">A passionate Python developer from Turkey</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=yagizsen0&label=Profile%20views&color=0e75b6&style=flat" alt="yagizsen0" /> </p>
 
-- 📫 Contact **senyagiz17@gmail.com**
+- 📫 Contact **senyagiz17@gmail.com** , **www.biberzahi.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
