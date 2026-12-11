@@ -6,15 +6,13 @@
   <br /><br />
 
   <a href="mailto:senyagiz17@gmail.com">
-    <img src="https://img.shields.io/badge/senyagiz17%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=00E5FF" alt="Email — senyagiz17@gmail.com" height="16" />
+    <img src="https://img.shields.io/badge/senyagiz17%40gmail.com-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email — senyagiz17@gmail.com" />
   </a>
-  &nbsp;
   <a href="https://www.instagram.com/yagizsen0" target="_blank">
-    <img src="https://img.shields.io/badge/%40yagizsen0-161B22?style=flat-square&logo=instagram&logoColor=E1306C" alt="Instagram — @yagizsen0" height="16" />
+    <img src="https://img.shields.io/badge/Instagram-%40yagizsen0-E1306C?style=for-the-badge&labelColor=161B22&logo=instagram&logoColor=E1306C" alt="Instagram — @yagizsen0" />
   </a>
-  &nbsp;
   <a href="https://www.x.com/yagizsen0" target="_blank">
-    <img src="https://img.shields.io/badge/%40yagizsen0-161B22?style=flat-square&logo=x&logoColor=F0EFEA" alt="X — @yagizsen0" height="16" />
+    <img src="https://img.shields.io/badge/X-%40yagizsen0-27272A?style=for-the-badge&labelColor=161B22&logo=x&logoColor=F0EFEA" alt="X — @yagizsen0" />
   </a>
 </div>
 
